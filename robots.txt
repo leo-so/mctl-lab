@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://leo-so.github.io/mctl-lab.github.io/sitemap.xml
+Sitemap: https://leo-so.github.io/mctl-lab/sitemap.xml
