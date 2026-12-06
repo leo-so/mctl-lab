@@ -5,6 +5,8 @@ title: publications
 description: Publications of the Music and Culture Technology Lab, in reverse chronological order.
 nav: true
 nav_order: 2
+_styles: >
+  .publications ol.bibliography li .author > em { border-bottom: none; }
 ---
 
 <!-- _pages/publications.md -->
