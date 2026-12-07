@@ -1,0 +1,81 @@
+# Lab members, shown on the "people" page (_pages/profiles.md).
+#
+# Groups appear in the order listed here; members appear in the order listed within each group.
+# Every field except `name` is optional:
+#   role:    affiliation or position, shown under the name
+#   photo:   file name inside assets/img/ (e.g. members/li-su.jpg); square photos look best.
+#            Without a photo, the member's initials are shown instead.
+#   email:   shows an envelope icon
+#   website: shows a globe icon
+#   bio:     research interests or a short description
+# The first group is shown with larger cards.
+
+- group: Principal Investigator
+  members:
+    - name: Li Su
+      role: Research Fellow, IIS, Academia Sinica
+      photo: members/li-su.jpg
+      email: lisu@iis.sinica.edu.tw
+      website: https://homepage.iis.sinica.edu.tw/pages/lisu/
+      bio: Music information retrieval, computational musicology, ...
+
+- group: Postdoctoral Research Fellows
+  members:
+    - name: Ming Cheng
+      bio: Computational musicology and the history of Taiwanese popular music
+
+- group: PhD Students
+  members:
+    - name: Aneeka Azmat
+      role: National Tsing Hua University (TIGP SNHCC)
+      bio: Music structure analysis
+    - name: Mequanent Argaw Muluneh
+      role: National Chengchi University (TIGP SNHCC)
+      bio: MIR for Ethiopian Orthodox Tewahedo Church (EOTC) chants
+    - name: Christofer Julio
+      role: National Chengchi University (TIGP SNHCC)
+      bio: Computational Roman numeral analysis, computational musicology
+    - name: Berihu Yohannes Tesfay
+      role: National Tsing Hua University (TIGP SNHCC)
+      bio: MIR for Ethiopian secular music
+    - name: Chih-Pin Tan
+      role: National Taiwan University
+      bio: Symbolic music representation learning
+    - name: Wei-Han Hsu
+      role: AS-NTU Data Science Degree Program
+      bio: AI DJ
+    - name: Tzu-Yun Hung
+      role: National Tsing Hua University (TIGP SNHCC)
+      bio: Computational music analysis
+
+- group: Research Assistants
+  members:
+    - name: Yung-Chuan Chang
+      bio: Music performance analysis, computational musicology, optical music recognition
+    - name: Yun-En Tsai
+      bio: Audio-to-score alignment
+    - name: Po-Fen Lin
+      bio: Administrative tasks
+    - name: Wan-Hsuan Lin
+      bio: Administrative tasks
+
+- group: MS Students
+  members:
+    - name: Josh Chen
+      role: National Taiwan University
+      bio: Audio-to-score alignment
+    - name: Yu-Ching Chen
+      role: National Tsing Hua University
+      bio: Analysis of Taiwanese pop music
+    - name: Hsiang-Chen Lin
+      role: National Tsing Hua University
+      bio: Chord recognition
+
+- group: Undergraduate Students
+  members:
+    - name: Ivy Ma
+      bio: Optical music recognition, music generation
+    - name: Yuli Hsu
+      bio: Optical music recognition
+    - name: Sheng-Rui Huang
+      bio: Music foundation models
