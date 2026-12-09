@@ -31,3 +31,118 @@
   # links:                       # remove the "#" at the start of these lines to use them
   #   - label: Dataset
   #     url: https://example.org/dataset
+
+- title: Computational music analysis
+  description: |
+    Music theory offers a rich vocabulary to describe how music is organized, from chords and keys to voices, motifs and musical form.
+    We develop computational models that perform these analyses on symbolic music data and, in turn, help musicologists study large
+    repertoires at scale. In harmony analysis, we proposed multi-task recurrent networks for functional harmony recognition [1] and the
+    Harmony Transformer, which jointly learns chord segmentation and Roman numeral analysis [2, 3]. We also study voice segregation and
+    melody line identification by learning note-to-note affinity [4], and repeated pattern (motif) discovery in polyphonic music [5, 6, 7].
+    For orchestral music, we investigate orchestral texture classification, i.e., the functional role of each instrument track in a
+    symphony [8, 9]. Along the way, we have released several annotated datasets: **BPS-FH** (functional harmony of Beethoven piano
+    sonatas), **BPS-Motif** (motif annotations of the same corpus), and **S3**, a symbolic dataset of symphonies by Mozart, Beethoven,
+    Dvořák and Tchaikovsky with structure, phrase, harmony and orchestral texture annotations.
+  references:
+    - chen2018functional
+    - chen2019harmony
+    - chen2021attend
+    - hsiao2021learning
+    - hsiao2023bps
+    - wang2025improving
+    - wang2026learning
+    - chu2023orchestral
+    - lin2025comparative
+  links:
+    - label: BPS-FH dataset
+      url: https://github.com/Tsung-Ping/functional-harmony
+    - label: BPS-Motif dataset
+      url: https://github.com/Wiilly07/Beethoven_motif
+    - label: S3 symphony dataset
+      url: https://github.com/iis-mctl/mctl-symphony-dataset
+    - label: Harmony Transformer code
+      url: https://github.com/Tsung-Ping/Harmony-Transformer
+
+- title: Multimodal music processing
+  description: |
+    Music is not only heard but also seen and performed with the body. We study the relationships among audio, symbolic scores,
+    and performers' movements. One line of work generates expressive body movements of performers from music, such as violinists
+    and pianists [1, 2, 3], leading to systems that create virtual violin performances directly from music [4]. To support
+    cross-modal research, we built **MOSA**, a large-scale dataset of music, 3D motion capture and semantic annotations of
+    professional performers [5], and we also recover 3D upper-body shapes from violin performance videos [6]. Another line of work
+    generates violin fingerings, i.e., the choice of string, hand position and finger for every note, either interactively [7],
+    with semi-supervised learning [8], or by fusing audio and symbolic information [9]; the **TNUA violin fingering dataset**
+    contains note-by-note fingering annotations by ten professional violinists. More recently, we are interested in optical
+    music recognition (OMR), the conversion of score images into machine-readable formats, starting with string quartets [10].
+  references:
+    - kao2020temporally
+    - liu2020body
+    - chen2021music
+    - lin2026automated
+    - huang2024mosa
+    - chen2026recovering
+    - chen2021positioning
+    - cheung2021semi
+    - lin2024enhancing
+    - hu2025optical
+  links:
+    - label: MOSA dataset
+      url: https://github.com/yufenhuang/MOSA-Music-mOtion-and-Semantic-Annotation-dataset
+    - label: TNUA violin fingering dataset
+      url: https://github.com/Tsung-Ping/Violin-Fingering-Generation
+
+- title: Music transcription
+  description: |
+    Automatic music transcription (AMT) converts audio recordings into symbolic representations such as notes, chords and
+    beats, and is one of the core problems of music information retrieval. We developed **Omnizart**, an open-source toolbox
+    that transcribes piano, multi-instrument polyphonic music, singing voice, drums, chords and beats in a single framework [1],
+    built upon our semantic-segmentation and instance-segmentation approaches to multi-instrument transcription [2, 3].
+    For singing voice, we proposed hierarchical classification networks [4], the VOCANO framework for note transcription of
+    singing in polyphonic music [5], phoneme-informed models [6], and music-language-model formulations of singing MIDI
+    transcription [7]. We also address instrument- and technique-specific transcription, including drums [8, 9], electric
+    guitar solos with playing techniques [10, 11], and technique-aware violin transcription [12], as well as semi-supervised
+    learning for low-resource real-world data [13].
+  references:
+    - wu2021omnizart
+    - wu2019polyphonic
+    - wu2020multi
+    - fu2019hierarchical
+    - hsu2021vocano
+    - yong2023phoneme
+    - sugimoto2025singing
+    - wei2021improving
+    - hsu2026separate
+    - su2019tent
+    - huang2023note
+    - wang2026vioptt
+    - cheuk2021reconvat
+  links:
+    - label: Omnizart
+      url: https://github.com/Music-and-Culture-Technology-Lab/omnizart
+
+- title: Computational musicology of non-Western music
+  description: |
+    Most music technologies are designed around Western tonal music. We develop computational methods that respect the theory
+    and practice of other musical traditions, in close collaboration with musicians and scholars of those traditions. For the
+    Chinese guqin, we jointly analyze modes and playing techniques in guqin performance with machine learning [1]. For the
+    liturgical chants (Zema) of the Ethiopian Orthodox Tewahedo Church (EOTC), we built a dataset of Yaredawi Zema with a focus on
+    horologium chants [2] and computationally analyzed the chanting modes (YeZema Silt) [3]. We further study the kiñit
+    (modal) system of Ethiopian secular music with self-supervised learning and computational analysis [4].
+  references:
+    - huang2020joint
+    - muluneh2024zema
+    - muluneh2024computational
+    - tesfay2026investigating
+  links:
+    - label: EOTC chant mode classification code
+      url: https://github.com/mequanent/ChantingModeClassification
+
+- title: The history of post-war Taiwanese pop music
+  description: |
+    How has Taiwanese popular music been produced, circulated and remembered since the end of World War II? Combining historical
+    research with digital methods, we study the people and networks behind post-war Taiwanese popular music, including the
+    composers, lyricists, arrangers, musicians and producers whose work is often missing from official records. Led by
+    Dr. Ming Cheng, our recent work examines the "backstage networks" of post-war Taiwanese popular music and argues that building
+    their digital existence is itself an intervention in how this history is written [1].
+  references:
+    - cheng2026digital
