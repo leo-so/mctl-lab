@@ -1,0 +1,33 @@
+# Research projects, shown on the "projects" page (_pages/projects.md).
+#
+# Projects appear in the order listed here. For each project:
+#   title:        project name (shown as a heading)
+#   image:        figure file inside assets/img/ (e.g. research/my-figure.png); optional
+#   image_alt:    short description of the figure, for screen readers; optional
+#   description:  the text, in Markdown. Keep the "|" after "description:" and indent every line.
+#                 Cite references as [1], [2], ... in the order they are listed under `references`.
+#   references:   keys of papers in _bibliography/papers.bib. Each paper is shown with its
+#                 PDF / Code / DOI buttons, exactly as on the publications page. To find a paper's key,
+#                 click its "Bib" button on the publications page: the key is the word right after "{".
+#   links:        extra buttons such as datasets, demos or code that are not tied to a paper; optional.
+
+- title: Music representation learning
+  image: research/representation-learning.png
+  image_alt: Phase and magnitude spectra of two audio segments combined to reconstruct a signal
+  description: |
+    Characterizing the latent structure of musical signals is a fundamental task underlying many music information retrieval (MIR) applications.
+    Different data modalities—including audio, symbolic representations, and even images of musical scores—each have unique characteristics
+    that distinguish them from other types of data. Our research explores a wide range of techniques, from fundamental time-frequency analysis
+    to modern self-supervised learning, aiming to develop representation learning methods tailored to music. Our previous work includes pitch
+    detection using classical signal processing techniques such as cepstral analysis [1]. More recent studies include local contrastive learning
+    for vocal melody estimation [2], and reconstruction-based learning for polyphonic note tracking [3]. In the symbolic domain, we also proposed
+    a token denoising mechanism to improve the accuracy of pretrained models across various music understanding tasks [4]. More recently, we have
+    developed a strong interest in music score images and the pretraining of cross-modal models.
+  references:
+    - su2023automatic
+    - su2026pitch
+    - hu2026self
+    - wang2025improving2
+  # links:                       # remove the "#" at the start of these lines to use them
+  #   - label: Dataset
+  #     url: https://example.org/dataset
